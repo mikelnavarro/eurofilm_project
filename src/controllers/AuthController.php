@@ -65,12 +65,6 @@ class AuthController extends Controller
                 'email' => $usuario->email,
                 'fecha_alta' => $usuario->createdAt,
             ];
-            $this->mailer->send(
-                $email,
-                'Bienvenida a Eurofilm',
-                $this->emailTemplate('bienvenida', ['username' => $username]),
-                ['from_name' => 'Eurofilm']
-            );
             $this->jsonResponse(['ok' => true, 'usuario' => $_SESSION['usuario']]);
         } else {
             $this->jsonResponse(['error' => 'No se ha podido registrar'], 500);

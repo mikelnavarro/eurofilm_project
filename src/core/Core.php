@@ -4,7 +4,7 @@ namespace Mikelnavarro\Eurofilm\Core;
 class Core
 {
     protected $controladorActual = 'Api';
-    protected $metodoActual = 'index';
+    protected $metodoActual = 'movies';
     protected array $parametros = [];
 
     public function __construct()
