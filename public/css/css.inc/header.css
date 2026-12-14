@@ -59,11 +59,11 @@ nav {
     gap: 8px;
 }
 
-.menu > li {
+.menu>li {
     position: relative;
 }
 
-.menu > li > a {
+.menu>li>a {
     display: block;
     padding: 10px 14px;
     border-radius: 999px;
@@ -72,7 +72,7 @@ nav {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.menu > li > a:hover {
+.menu>li>a:hover {
     color: #ebbb15;
     background: rgba(255, 255, 255, 0.08);
 }
@@ -122,6 +122,7 @@ nav {
     font-size: 1.9rem;
 
 }
+
 #busqueda-titulo {
     padding: 10px 15px;
     width: 50%;
@@ -130,6 +131,15 @@ nav {
     outline: none;
     background: #2c3e50;
     color: white;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin: 20px 0;
 }
 
 #btn-buscar {
@@ -179,7 +189,7 @@ nav {
         gap: 6px;
     }
 
-    .menu > li > a {
+    .menu>li>a {
         padding: 9px 12px;
         font-size: 0.92rem;
     }
